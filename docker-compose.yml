@@ -1,0 +1,11 @@
+services:
+  sawyer:
+    image: osrf/ros:noetic-desktop-full
+    container_name: sawyer_noetic
+    network_mode: host
+    volumes:
+      - .:/root/sawyer_ws
+    working_dir: /root/sawyer_ws
+    stdin_open: true
+    tty: true
+    command: /bin/bash
